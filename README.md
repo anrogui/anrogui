@@ -1,16 +1,15 @@
-## Hi there 👋
+# ¡Hola! Soy Ángel Romero Guijo 👋
 
-<!--
-**anrogui/anrogui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+En GitHub soy [@anrogui](https://github.com/anrogui). Estudio Desarrollo de Aplicaciones Web (DAW) y por aquí comparto lo que voy construyendo mientras aprendo.
 
-Here are some ideas to get you started:
+## 🚀 Proyectos destacados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Despliegue de una aplicación Django](https://github.com/anrogui/proyecto-scrum-desplieguedjango)** · Proyecto en Python y Django al que incorporé Docker para el despliegue.
+- **[Héroes y villanos](https://github.com/anrogui/heroesYvillanos)** · Proyecto en Python con temática de superhéroes.
+- **LifeOS** · Mi proyecto intermodular de DAW, en fase de diseño. Es un panel personal pensado para que estudiantes y jóvenes puedan organizar sus planes, gestionar tareas y llevar un registro de sus gastos en un solo sitio. El frontend está planteado con JavaScript, Vite, HTML y CSS.
+
+## 🛠️ Tecnologías que he usado
+
+- **Web** · HTML, JavaScript y React
+- **Backend** · Node.js, PHP, Laravel, Python y Django
+- **Otros** · Kotlin y Docker
