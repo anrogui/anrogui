@@ -12,4 +12,5 @@ En GitHub soy [@anrogui](https://github.com/anrogui). Estudio Desarrollo de Apli
 
 - **Web** · HTML, JavaScript y React
 - **Backend** · Node.js, PHP, Laravel, Python y Django
+- **Base de datos** ·Mysql,Postgre
 - **Otros** · Kotlin y Docker
